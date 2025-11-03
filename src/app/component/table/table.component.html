@@ -1,0 +1,307 @@
+
+
+ <div class="container">
+    <h1>Table:</h1>
+    <div class="row">
+
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Sr.No.</th>
+                        <th>EmpId</th>
+                        <th>EmpName</th>
+                        <th>Designation </th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Ispermanent</th>
+                        <th>Email</th>
+                        <th>Conatact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let emp of employe; else let i=index;">
+                        <td>{{i+1}}</td>
+                        <td>{{emp.empId}}</td>
+                        <td>{{emp.empName}}</td>
+                        <td>{{emp.designation}}</td>
+                        <td>{{emp.department}}</td>
+                        <td>{{emp.salary}}</td>
+                        <td>{{emp.isPermanent? "yes" :"No"}}</td>
+                        <td>{{emp.email}}</td>
+                        <td>{{emp.contact}}</td>
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+         <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>RollNo</th>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Year </th>
+                       <th>Isppased</th>
+                       <th>Email</th>
+                        <th>Conatact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let std of student;">
+                       
+                        <td>{{std.rollNo}}</td>
+                        <td>{{std.name}}</td>
+                        <td>{{std.course}}</td>
+                        <td>{{std.year}}</td>
+                        <td>{{std.isPassed? "yes" :"No"}}</td>
+                        <td>{{std.email}}</td>
+                        <td>{{std.contact}}</td>
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+         <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Sr.No.</th>
+                        <th>ProductId</th>
+                        <th>Product Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                       <th>Stock</th>
+                       <th>IsAvailable</th>
+                        <th>brand</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let prd of product; else let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{prd.prodId}}</td>
+                        <td>{{prd.prodName}}</td>
+                        <td>{{prd.category}}</td>
+                        <td>{{prd.price}}</td>
+                        <td>{{prd.stock}}</td>
+                        <td>{{prd.isAvailable? "yes" :"No"}}</td>
+                        <td>{{prd.brand}}</td>
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Sr.No.</th>
+                        <th>CourseId</th>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                        <th>Fees</th>
+                       <th>Mode</th>
+                       <th>IsActive</th>
+                        <th>Trainer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let crs of course; else let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{crs.courseId}}</td>
+                        <td>{{crs.courseName}}</td>
+                        <td>{{crs.duration}}</td>
+                         <td>{{crs.fees}}</td>
+                        <td>{{crs.mode}}</td>
+                        <td>{{crs.isActive? "yes" :"No"}}</td>
+                        <td>{{crs.trainer}}</td>
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+         <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                       
+                        <th>BookId</th>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Price</th>
+                       <th>Pages</th>
+                       <th>IsAvailable</th>
+                        <th>Genre</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let bk of book; else let i=index">
+                      
+                        <td>{{bk. bookId}}</td>
+                        <td>{{bk.title}}</td>
+                        <td>{{bk.author}}</td>
+                         <td>{{bk.price}}</td>
+                        <td>{{bk.pages}}</td>
+                        <td>{{bk.isAvailable? "yes" :"No"}}</td>
+                        <td>{{bk.genre}}</td>
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                       
+                        <th>CustomerId</th>
+                        <th>Name</th>
+                        <th>City</th>
+                        <th>Age</th>
+                       <th>Email</th>
+                       <th>IsPrime</th>
+                        <th>Contact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let cstm of customer; else let i=index">
+                      
+                        <td>{{cstm. custId}}</td>
+                        <td>{{cstm.name}}</td>
+                        <td>{{cstm.city}}</td>
+                         <td>{{cstm.age}}</td>
+                        <td>{{cstm.email}}</td>
+                        <td>{{cstm.isPrime? "yes" :"No"}}</td>
+                        <td>{{cstm.contact}}</td>
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                       <th>Sr.No.</th>
+                        <th>OrderId</th>
+                        <th>CustomerName</th>
+                        <th>Product</th>
+                        <th>Amount</th>
+                       <th>Status</th>
+                       <th>Date</th>
+                       
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let odr of order; else let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{odr. orderId}}</td>
+                        <td>{{odr.customerName}}</td>
+                        <td>{{odr.product}}</td>
+                         <td>{{odr.amount}}</td>
+                        <td>{{odr.status}}</td>
+                        <td>{{odr.date}}</td>
+                        
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                       
+                        <th>MovieId</th>
+                        <th>Title</th>
+                        <th>genre</th>
+                        <th>rating</th>
+                       <th>releaseYear</th>
+                       <th>isHit</th>
+                       <th>Langauge</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let mve of movie; else let i=index">
+                        
+                        <td>{{mve. movieId}}</td>
+                        <td>{{mve.title}}</td>
+                        <td>{{mve.genre}}</td>
+                        <td>{{mve.rating}}</td>
+                         <td>{{mve.releaseYear}}</td>
+                        <td>{{mve.isHit? "yes" :"No"}}</td>
+                        <td>{{mve.language}}</td>
+                        
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                       
+                        <th>TeacherId</th>
+                        <th>Name</th>
+                        <th>Subject</th>
+                        <th>Experience</th>
+                       <th>Salary</th>
+                       <th>IsFulltime</th>
+                       <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let teach of teacher; else let i=index">
+                        
+                        <td>{{teach. teacherId}}</td>
+                        <td>{{teach.name}}</td>
+                        <td>{{teach.subject}}</td>
+                        <td>{{teach.experience}}</td>
+                         <td>{{teach.salary}}</td>
+                        <td>{{teach.isFullTime? "yes" :"No"}}</td>
+                        <td>{{teach.email}}</td>
+                        
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+        <div class="col-8 mb-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                       
+                        <th>VehicleId</th>
+                        <th>Brand</th>
+                        <th>Model</th>
+                        <th>Type</th>
+                       <th>Price</th>
+                       <th>Isavailable</th>
+                       <th>Fuel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let veh of vehicle; else let i=index">
+                        
+                        <td>{{veh. vehicleId}}</td>
+                        <td>{{veh.brand}}</td>
+                        <td>{{veh.model}}</td>
+                        <td>{{veh.type}}</td>
+                         <td>{{veh.price}}</td>
+                        <td>{{veh.isAvailable? "yes" :"No"}}</td>
+                        <td>{{veh.fuel}}</td>
+                        
+                       
+                        
+                    </tr>
+                </tbody> 
+            </table>
+        </div>
+    </div>
+ </div>
